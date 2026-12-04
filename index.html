@@ -1168,9 +1168,9 @@ function openCartel(cid){ED={cid};const c=CT[cid];
   document.addEventListener("keydown",escClose);
 }
 function buildForm(){
-  const c=CT[ED.cid];const dis=CAN?"":" disabled";
+  const c=CT[ED.cid];const dis="";
   const camps=[["","Sin campaña"]].concat(S.cfg.camps.map(x=>[x.id,x.name,x.color]));
-  $("edForm").innerHTML=(CAN?"":'<div class="ro">Modo lectura: solo el dueño o editores pueden cambiar precios.</div>')+
+  $("edForm").innerHTML=
   c.blocks.map((b,bi)=>{const p=pk(b.model);const vs=MD[b.model].variants;const lbl=k=>(vs.find(v=>v.k===k)||{l:k}).l;
    return `<div class="panel"><h5>${esc(b.name)}<small>${MD[b.model].year} · ${ST[status(MD[b.model])]}</small></h5>
     ${c.nlab?"":`<div class="modo" role="group" aria-label="Tipo de oferta"><button type="button" class="modo-b" data-modo="tarjeta" data-mm="${b.model}" aria-pressed="${modoOf(b.model)==="tarjeta"}"${dis}>Precio CMR</button><button type="button" class="modo-b" data-modo="oferta" data-mm="${b.model}" aria-pressed="${modoOf(b.model)==="oferta"}"${dis}>Precio oferta</button></div>`}
@@ -1656,7 +1656,7 @@ let FCL=[];const FDBS={};const FIMG={};let FDBT=null;const FIMGQ={};
 function needImg(sku){if(!sku||FIMG[sku]||FIMGQ[sku]||!FDB)return FIMGQ[sku]&&FIMGQ[sku].p;let done;const p=new Promise(r=>done=r);FIMGQ[sku]={p};
   try{FDB.doc("config/claude_img_"+sku).onSnapshot(s=>{const v=s.exists?(s.data()||{}).d:null;if(v&&/^data:image\//.test(v)){FIMG[sku]=v;document.querySelectorAll(`[data-isku="${sku}"]`).forEach(el=>{if(el.tagName==="IMG")el.src=v;else{const im=document.createElement("img");im.className="fcl-img";im.alt="";im.src=v;im.dataset.isku=sku;el.replaceWith(im)}})}done(FIMG[sku]||null)},()=>done(null))}catch(e){done(null)}return p}let FDBC={cats:{},leido:""};try{const o=JSON.parse(sessionStorage.getItem("fdbc")||localStorage.getItem("fdbc_v2")||"null");if(o&&o.cats)FDBC=o}catch(e){}
 /* base incluida en la app (precios por categoría y fotos), por si la base en línea no está disponible, p. ej. en GitHub Pages */
-const SEED_TS=1796395643152;try{const sd=JSON.parse($("seeddb").textContent);if(!Object.keys(FDBC.cats).length||(FDBC.ts||0)<SEED_TS){FDBC={cats:{},leido:"",ts:SEED_TS};Object.entries(sd).forEach(([key,v])=>{const [cat,fold]=key.split("__");if(!FDBC.cats[cat])FDBC.cats[cat]={};FDBC.cats[cat][fold||"_"]=v.items||[];if(v.leido&&!FDBC.leido)FDBC.leido=v.leido})}}catch(e){}
+const SEED_TS=1796396247048;try{const sd=JSON.parse($("seeddb").textContent);if(!Object.keys(FDBC.cats).length||(FDBC.ts||0)<SEED_TS){FDBC={cats:{},leido:"",ts:SEED_TS};Object.entries(sd).forEach(([key,v])=>{const [cat,fold]=key.split("__");if(!FDBC.cats[cat])FDBC.cats[cat]={};FDBC.cats[cat][fold||"_"]=v.items||[];if(v.leido&&!FDBC.leido)FDBC.leido=v.leido})}}catch(e){}
 fetch("datos/fotos.json").then(r=>r.ok?r.json():{}).then(j=>{if(!j||typeof j!=="object")return;Object.entries(j).forEach(([k,v])=>{if(!FIMG[k]&&/^data:image\//.test(v))FIMG[k]=v});document.querySelectorAll("[data-isku]").forEach(el=>{const v=FIMG[el.dataset.isku];if(!v)return;if(el.tagName==="IMG"){if(el.src!==v)el.src=v}else{const im=document.createElement("img");im.className="fcl-img";im.alt="";im.src=v;im.dataset.isku=el.dataset.isku;el.replaceWith(im)}})}).catch(()=>{});
 let FCLQ="";
 const CLI={iphone:'<rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 5h3"/>',
@@ -1825,7 +1825,7 @@ function fOpen(id,showPaste){const it=F.items[id];if(!it)return;FED={id};
   $("faPng").onclick=()=>fPNG(F.items[FED.id]);$("faPdf").onclick=()=>fPDF(F.items[FED.id]);$("faSheet").onclick=()=>fSheetPDF(F.items[FED.id]);$("faAdd").onclick=()=>fqAdd(F.items[FED.id]);
   $("faSize").onchange=e=>{it.size=e.target.value;it.fixSize=true;fTouch(it.id);fForm();fPrev()};
   document.addEventListener("keydown",escClose)}
-function fForm(showPaste){const it=F.items[FED.id];const size=FSIZES[it.size]||FSIZES.carta;const dis=CAN?"":" disabled";
+function fForm(showPaste){const it=F.items[FED.id];const size=FSIZES[it.size]||FSIZES.carta;const dis="";
   const inp=(id,lab,val,ph,money)=>`<div class="fld"><label class="lab" for="fa_${id}">${lab}</label><input class="inp${money?" money":""}" id="fa_${id}" data-fa="${id}"${money?' inputmode="numeric"':""} value="${esc(money?(nP(val)?clp(nP(val)):""):(val||""))}" placeholder="${esc(ph||"")}"${dis}></div>`;
   const top=fBest(it);
   const plansHTML=`<div class="panel"><h5>Planes por compañía<small>${(it.plans||[]).length} cargados</small></h5>
@@ -1848,7 +1848,7 @@ function fForm(showPaste){const it=F.items[FED.id];const size=FSIZES[it.size]||F
     <div class="row2">${inp("pNormal","Precio normal",it.pNormal,"$",true)}${inp("pInternet","Todo medio de pago",it.pInternet,"$",true)}${inp("pCMR","Precio CMR (OU)",it.pCMR,"$",true)}
     ${size.cae?`<div class="fld"><label class="lab" for="fa_cq">Cuotas</label>${cqSel("fa_cq",it.cq||"12",'data-fa="cq"',dis)}</div>`:""}</div>
     ${size.cae?`<label class="chk"><input type="checkbox" id="fa_cae" data-fachk="caeOn"${it.caeOn?" checked":""}${dis}> Mostrar cuotas, CAE y CTC</label>`:""}</div>`;
-  $("faForm").innerHTML=(CAN?"":'<div class="ro">Modo lectura: solo el dueño o editores pueden cambiar carteles.</div>')+
+  $("faForm").innerHTML=
   `<div class="panel"><h5>Captura de pantalla</h5><div class="hint">Sube una o varias capturas, o pégalas (⌘V / Ctrl+V), de la página de falabella.com y se completan nombre, precios, stock, SKU y los planes por compañía.</div><div class="fpzrow" style="margin:0"><label class="pill" for="faShot" style="cursor:pointer">Subir capturas</label><button type="button" class="pill gray" data-fpastebtn${dis}>Pegar captura</button></div><div class="fpz" contenteditable="true" role="textbox" aria-label="Pega aquí la captura" data-ph="O toca aquí y elige Pegar"></div><input type="file" id="faShot" accept="image/png,image/jpeg,image/webp" multiple hidden${dis}></div>
   <div class="panel"><h5>Link de falabella.com</h5><div class="fsearch sm"><input class="inp" id="fa_url" data-fa="url" type="url" value="${esc(it.url||"")}" placeholder="https://www.falabella.com/…"${dis}><button type="button" class="pill" id="faReload"${dis}>Autocompletar</button></div><div class="hint" id="faMsg"></div>
    <details class="fpaste"${showPaste?" open":""}><summary>¿No se completó? Pega el texto de la página</summary><div class="hint">En falabella.com selecciona todo (⌘A o Ctrl+A), copia (⌘C o Ctrl+C) y pégalo aquí.</div><textarea class="inp" id="fa_paste" rows="5" placeholder="Pega aquí el contenido de la página"${dis}></textarea><button type="button" class="pill gray" id="faParse" style="align-self:flex-start"${dis}>Leer texto pegado</button></details></div>
@@ -1883,7 +1883,7 @@ let fPrevT=null;
 function fPrev(){if(!FED)return;const it=F.items[FED.id];const st=$("faStage"),inn=$("faStageIn");if(!st)return;
   inn.innerHTML=fHTML(it);inn.style.transform="none";const el=inn.querySelector("article");fLayout(inn,it);
   const fit=()=>{const w=el.offsetWidth,h=el.offsetHeight;const sc=Math.min(1,(st.clientWidth-32)/w);inn.style.width=w+"px";inn.style.transformOrigin="top left";inn.style.transform=`scale(${sc})`;st.style.height=(h*sc+32)+"px"};
-  const addPh=h=>{if(!CAN||h.querySelector(".fph"))return;const d=document.createElement("label");d.className="fph";d.htmlFor="fa_imgf";d.innerHTML="<b>+</b>Foto del equipo<br><small>Haz clic o arrastra aquí</small>";
+  const addPh=h=>{if(h.querySelector(".fph"))return;const d=document.createElement("label");d.className="fph";d.htmlFor="fa_imgf";d.innerHTML="<b>+</b>Foto del equipo<br><small>Haz clic o arrastra aquí</small>";
     d.addEventListener("dragover",e=>{e.preventDefault();d.classList.add("over")});d.addEventListener("dragleave",()=>d.classList.remove("over"));
     d.addEventListener("drop",e=>{e.preventDefault();e.stopPropagation();d.classList.remove("over");const f=e.dataTransfer.files[0];if(f)fSetPhoto(it,f)});h.appendChild(d)};
   inn.querySelectorAll(".pl-hero-l").forEach(h=>{const im=h.querySelector(".pl-img");if(!im)addPh(h);else{const bad=()=>addPh(h);im.addEventListener("error",bad);if(im.complete&&!im.naturalWidth)bad()}});
@@ -1891,7 +1891,7 @@ function fPrev(){if(!FED)return;const it=F.items[FED.id];const st=$("faStage"),i
   const size=FSIZES[it.size];$("faNote").textContent=`${size.label} · ${String(size.w).replace(".",",")} × ${String(size.h).replace(".",",")} cm`;
   const n=fPerSheet(size);const sb=$("faSheet");if(sb){sb.hidden=n<2;sb.textContent=`Hoja Carta con ${n} iguales`}const ab=$("faAdd");if(ab){ab.hidden=n<2;ab.textContent=`+ Agregar a la hoja${FQ.length?` (${FQ.length})`:""}`}
   const w=fChecks(it);$("faChecks").innerHTML=w.length?`<div class="fwarn"><b>Antes de imprimir revisa:</b><ul>${w.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:`<div class="fok">Cartel completo, listo para imprimir.</div>`}
-function fInput(t){const it=F.items[FED.id];if(!it||!CAN)return false;
+function fInput(t){const it=F.items[FED.id];if(!it)return false;
   if(t.dataset.fa){const k=t.dataset.fa;const money=t.classList.contains("money");let v=t.value;
     if(money){const d=nP(v);const back=t.value.length-t.selectionStart;t.value=d?clp(d):"";try{const p=Math.max(0,t.value.length-back);t.setSelectionRange(p,p)}catch(_){}v=d}
     it[k]=v;if(k==="url"){it.kind=/\/plans\//i.test(v)?"plan":it.kind}if(k==="cat")it.catSet=true;if(/^(marca|modelo|categoria)$/.test(k)&&!it.catSet&&it.kind!=="plan")it.cat=fCatOf([it.categoria,it.marca,it.modelo].join(" "));
@@ -2355,7 +2355,7 @@ document.addEventListener("click",e=>{const t=e.target;
    {const cc=t.closest("[data-clcat]");if(cc){const k=cc.dataset.clcat;FUI.clCat=FUI.clCat===k?"":k;FUI.clFold="";FCLQ="";fSaveUI();renderFal();const b=$("fClBox");if(b)b.scrollIntoView({block:"start",behavior:"smooth"});return}}
    {const cf=t.closest("[data-clfold]");if(cf){FUI.clFold=cf.dataset.clfold;FCLQ="";fSaveUI();renderFal();const b=$("fClBox");if(b)b.scrollIntoView({block:"start",behavior:"smooth"});return}}
    {const mk=t.closest("[data-clmk]");if(mk){fClMake(+mk.dataset.clmk);return}}if(t.closest("#fBlank")){const sv=FUI.size;if(!sv)FUI.size="carta";const it=fNew("");FUI.size=sv;it.fixSize=true;F.items[it.id]=it;fOpen(it.id,true);return}
-   const d=t.closest("[data-fpdel]");if(d&&FED&&CAN){const it=F.items[FED.id];it.plans.splice(+d.dataset.fpdel,1);fTouch(it.id);fForm();fPrev();return}}
+   const d=t.closest("[data-fpdel]");if(d&&FED){const it=F.items[FED.id];it.plans.splice(+d.dataset.fpdel,1);fTouch(it.id);fForm();fPrev();return}}
   const v=t.closest("[data-view]");if(v){go(v.dataset.view);return}
   if(t.closest("#nCalc")||t.closest("#hCalc")){openCalc();return}
   if(t.closest("#nCamps")){openCamps();return}
@@ -2366,7 +2366,7 @@ document.addEventListener("click",e=>{const t=e.target;
   if(t.closest("#bLinePdf")){const ms=lineModels().filter(([k])=>priced(k));const L=ms.length?ms:lineModels();
     const pick=m=>UI.fmt==="all"?m.sheets[0]:(m.sheets.find(s=>UI.fmt==="D"?CT[s].dual:CT[s].fmt===UI.fmt&&!CT[s].dual)||m.sheets[0]);
     dPDF([...new Set(L.map(([,m])=>pick(m)))],"Carteles_"+LNAME[UI.view].replace(/\s+/g,"_")+".pdf");return}
-  if(!ED||!CAN)return;
+  if(!ED)return;
   {const md=t.closest("[data-modo]");if(md){const p=PM(md.dataset.mm);p.modo=md.dataset.modo==="oferta"?"oferta":"tarjeta";touch(md.dataset.mm);buildForm();refreshEd();render();return}}
   const cp=t.closest("[data-camp]");if(cp){const p=PM(cp.dataset.cm);p.camp=cp.dataset.camp;document.querySelectorAll(`[data-camp][data-cm="${cp.dataset.cm}"]`).forEach(x=>x.setAttribute("aria-pressed",x===cp));touch(cp.dataset.cm);refreshEd();return}
   const sw=t.closest("[data-sw]");if(sw){const p=PM(sw.dataset.cm);const h=sw.dataset.sw;const i=p.colors.indexOf(h);i<0?p.colors.push(h):p.colors.splice(i,1);sw.setAttribute("aria-pressed",i<0);touch(sw.dataset.cm);refreshEd();return}
@@ -2375,7 +2375,7 @@ document.addEventListener("click",e=>{const t=e.target;
 document.addEventListener("input",e=>{const t=e.target;
   if(FED&&$("faForm")&&$("faForm").contains(t)){fInput(t);return}
   if(t.id==="fQ"){UI.q=t.value;saveUI();const pos=t.selectionStart;(UI.view==="asc"?renderASC():renderLine());const n=$("fQ");n.focus();try{n.setSelectionRange(pos,pos)}catch(_){}return}
-  if(!ED||!CAN||!$("edForm")||!$("edForm").contains(t))return;
+  if(!ED||!$("edForm")||!$("edForm").contains(t))return;
   const money=()=>{const d=dg(t.value);const back=t.value.length-t.selectionStart;t.value=d?clp(d):"";try{const p=Math.max(0,t.value.length-back);t.setSelectionRange(p,p)}catch(_){}return d};
   if(t.dataset.f){const p=PM(t.dataset.m);const k=t.dataset.k;p.v[k]=p.v[k]||{n:"",o:"",i:""};p.v[k][t.dataset.f]=money();touch(t.dataset.m);refreshEd();return}
   if(t.dataset.add!=null){S.cfg.add[t.dataset.add]=money();touch();refreshEd();return}
@@ -2391,7 +2391,7 @@ document.addEventListener("change",e=>{const t=e.target;
   if(t.id==="fYear"){UI.year=t.value;saveUI();renderLine();return}
   if(t.id==="fFmt"){UI.fmt=t.value;saveUI();renderLine();return}
   if(t.id==="fPrice"){UI.price=t.value;saveUI();(UI.view==="asc"?renderASC():renderLine());return}
-  if(!ED||!CAN)return;
+  if(!ED)return;
   if(t.dataset.nv){const p=PM(t.dataset.nv);p.nuevo=t.checked;touch(t.dataset.nv);refreshEd();return}
   if(t.id==="nq"){S.cfg.nCuotas=t.value;touch();buildForm();refreshEd();return}
   if(t.dataset.pl){const p=PM(t.dataset.pl);p.plan=t.value;touch(t.dataset.pl);refreshEd();return}
