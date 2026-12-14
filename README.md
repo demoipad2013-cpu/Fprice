@@ -1,22 +1,25 @@
-# Calculadora Apple · Falabella Costanera
+# Fprice
 
-Calculadora de cuotas para vendedores Apple: garantía extendida, Seguro Connect, planes (Claro, Entel, WOM), Exchange y Compra Protegida.
+Carteles de precio Apple y Falabella para Falabella Costanera, listos para imprimir con el mismo diseño y márgenes del Excel.
 
-- `index.html`: la app completa (un solo archivo).
-- `datos/`: precios, planes y Exchange en JSON, como referencia.
+**Secciones:** Price Tickets Apple (lanzamiento NPI destacado, iPhone, Mac, iPad, Apple Watch, HomePod, AirPods y Apple Shop Core Falabella Costanera) · Precios Falabella · Pestañas evento Falabella · Flejes Accesorios · Calculadora Falabella.
 
-## Cambios
+## Archivos
 
-### 07/12/2026
-- Recomendado: insignia 2x1 en dorado («2 años de garantía extendida al precio de 1 año») para iPhone 15, 16, 17, Air y 18 Pro Max; botón para aplicar o quitar el −20 % de la garantía de 1 año en Mac e iPad.
-- Precios de iPhone actualizados: 18 Pro Max, 18 Pro, 17 y Duo (con su precio CMR). Garantía iPhone 17: $109.990 (1 año) y 2 años al precio de 1.
-- Precios de Mac, iPad y Apple Watch actualizados desde falabella.com; Exchange revisado (sin cambios).
-- Garantía: MacBook Air 13" 512GB vuelve a $174.990 (1 año); Apple Watch SE 44 mm $49.990 / $78.990; Apple Watch S12 46 mm $69.990 / $102.990.
+| Archivo | Para qué sirve |
+| --- | --- |
+| `index.html` | La App |
+| `datos/plantillas.json` | Diseño exacto de cada hoja del Excel |
+| `datos/fotos.json` | Fotos de los equipos de Precios Falabella |
+| `datos/xl-main.txt` | Excel base Price Ticket NPI (para "Descargar Excel") |
+| `datos/xl-asc.txt` | Excel base Apple Shop Core (para "Descargar Excel") |
+| `datos/xl-mbp14m6.txt` | Excel base MacBook Pro 14" M6 de Apple Shop Core |
+| `.nojekyll` | Hace que GitHub Pages publique los archivos tal cual |
 
-### 04/12/2026
-- Promociones de garantía: iPhone 15, 16, 17, Air y 18 Pro Max con 2 años al precio de 1; Mac e iPad con −20 % en 1 año.
-- Mac: garantía publicada por producto con precio oferta o normal; tramo por precio con CMR o precio manual.
-- Nuevos: MacBook Air 13" 24GB · 1TB y MacBook Air 15".
+## Publicar en GitHub Pages
 
-### 03/12/2026
-- Precios, planes y Exchange actualizados; garantía revisada producto por producto.
+1. Descomprime el zip y sube todo el contenido a la raíz del repositorio (incluida la carpeta `datos`).
+2. En el repositorio: **Settings → Pages → Branch: main / (root) → Save**.
+3. Después de 1 o 2 minutos la App queda en `https://<usuario>.github.io/<repositorio>/`.
+
+Para actualizar, sube el `index.html` y la carpeta `datos` nuevos con los mismos nombres: reemplazan a los anteriores.
