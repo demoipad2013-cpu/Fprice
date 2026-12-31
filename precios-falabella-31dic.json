@@ -1,0 +1,3325 @@
+{
+ "iphone__liberados": {
+  "items": [
+   {
+    "capacidad": "256GB",
+    "color": "Lavanda/Blanco/Negro/Azul Niebla/Salvia",
+    "colores": [
+     "Lavanda",
+     "Blanco",
+     "Negro",
+     "Azul Niebla",
+     "Salvia"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564056_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17",
+    "planes": [],
+    "precioCMR": 1049990,
+    "precioNormal": 1099990,
+    "precioOferta": 1049990,
+    "sku": "17564056",
+    "skus": [
+     "17564059",
+     "17564057",
+     "17564056",
+     "17564058",
+     "17564060"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564056"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Azul Niebla",
+    "colores": [
+     "Azul Niebla"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564063_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17",
+    "planes": [],
+    "precioCMR": 1259990,
+    "precioNormal": 1259990,
+    "precioOferta": 1259990,
+    "sku": "17564063",
+    "skus": [
+     "17564063"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564063"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Lavanda/Negro/Salvia/Blanco",
+    "colores": [
+     "Lavanda",
+     "Negro",
+     "Salvia",
+     "Blanco"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564061_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17",
+    "planes": [],
+    "precioCMR": 1299990,
+    "precioNormal": 1359990,
+    "precioOferta": 1299990,
+    "sku": "17564061",
+    "skus": [
+     "17564064",
+     "17564061",
+     "17564065",
+     "17564062"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564061"
+   },
+   {
+    "capacidad": "1TB",
+    "color": "Naranjo Cósmico/Azul/Plata",
+    "colores": [
+     "Naranjo Cósmico",
+     "Azul",
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564073_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro",
+    "planes": [],
+    "precioCMR": 1949990,
+    "precioNormal": 1949990,
+    "precioOferta": 1949990,
+    "sku": "17564073",
+    "skus": [
+     "17564073",
+     "17564074",
+     "17564072"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564073"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Naranjo Cósmico/Plata/Azul",
+    "colores": [
+     "Naranjo Cósmico",
+     "Plata",
+     "Azul"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564067_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro",
+    "planes": [],
+    "precioCMR": 1399990,
+    "precioNormal": 1429990,
+    "precioOferta": 1399990,
+    "sku": "17564067",
+    "skus": [
+     "17564067",
+     "17564066",
+     "17564068"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564067"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Naranjo Cósmico/Azul/Plata",
+    "colores": [
+     "Naranjo Cósmico",
+     "Azul",
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564069_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro",
+    "planes": [],
+    "precioCMR": 1519990,
+    "precioNormal": 1689990,
+    "precioOferta": 1519990,
+    "sku": "17564069",
+    "skus": [
+     "17564070",
+     "17564071",
+     "17564069"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564069"
+   },
+   {
+    "capacidad": "1TB",
+    "color": "Naranjo Cósmico/Plata/Azul",
+    "colores": [
+     "Naranjo Cósmico",
+     "Plata",
+     "Azul"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564081_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro Max",
+    "planes": [],
+    "precioCMR": 2069990,
+    "precioNormal": 2069990,
+    "precioOferta": 2069990,
+    "sku": "17564081",
+    "skus": [
+     "17564082",
+     "17564081",
+     "17564083"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564081"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Naranjo Cósmico/Azul/Plata",
+    "colores": [
+     "Naranjo Cósmico",
+     "Azul",
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564076_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro Max",
+    "planes": [],
+    "precioCMR": 1499990,
+    "precioNormal": 1549990,
+    "precioOferta": 1499990,
+    "sku": "17564076",
+    "skus": [
+     "17564076",
+     "17564077",
+     "17564075"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564076"
+   },
+   {
+    "capacidad": "2TB",
+    "color": "Plata/Azul/Naranjo Cósmico",
+    "colores": [
+     "Plata",
+     "Azul",
+     "Naranjo Cósmico"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564084_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro Max",
+    "planes": [],
+    "precioCMR": 2569990,
+    "precioNormal": 2569990,
+    "precioOferta": 2569990,
+    "sku": "17564084",
+    "skus": [
+     "17564084",
+     "17564086",
+     "17564085"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564084"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Naranjo Cósmico/Azul/Plata",
+    "colores": [
+     "Naranjo Cósmico",
+     "Azul",
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564078_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro Max",
+    "planes": [],
+    "precioCMR": 1629990,
+    "precioNormal": 1809990,
+    "precioOferta": 1629990,
+    "sku": "17564078",
+    "skus": [
+     "17564079",
+     "17564080",
+     "17564078"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564078"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Negro/Blanco/Rosado",
+    "colores": [
+     "Negro",
+     "Blanco",
+     "Rosado"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17683635_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17e",
+    "planes": [],
+    "precioCMR": 819990,
+    "precioNormal": 849990,
+    "precioOferta": 819990,
+    "sku": "17683635",
+    "skus": [
+     "17683635",
+     "17683636",
+     "17683637"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17683635"
+   },
+   {
+    "capacidad": "1TB",
+    "color": "Glaciar/Plata/Negro/Borgoña",
+    "colores": [
+     "Glaciar",
+     "Plata",
+     "Negro",
+     "Borgoña"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776872_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro",
+    "planes": [],
+    "precioCMR": 2249990,
+    "precioNormal": 2329990,
+    "precioOferta": 2249990,
+    "sku": "17776872",
+    "skus": [
+     "17776874",
+     "17776872",
+     "17776871",
+     "17776873"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776872"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Plata/Borgoña/Glaciar/Negro",
+    "colores": [
+     "Plata",
+     "Borgoña",
+     "Glaciar",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776863_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro",
+    "planes": [],
+    "precioCMR": 1479990,
+    "precioNormal": 1549990,
+    "precioOferta": 1479990,
+    "sku": "17776863",
+    "skus": [
+     "17776864",
+     "17776865",
+     "17776866",
+     "17776863"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776863"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Plata/Glaciar/Negro/Borgoña",
+    "colores": [
+     "Plata",
+     "Glaciar",
+     "Negro",
+     "Borgoña"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776867_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro",
+    "planes": [],
+    "precioCMR": 1729990,
+    "precioNormal": 1809990,
+    "precioOferta": 1729990,
+    "sku": "17776867",
+    "skus": [
+     "17776868",
+     "17776870",
+     "17776867",
+     "17776869"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776867"
+   },
+   {
+    "capacidad": "1TB",
+    "color": "Borgoña/Negro/Glaciar/Plata",
+    "colores": [
+     "Borgoña",
+     "Negro",
+     "Glaciar",
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776883_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro Max",
+    "planes": [],
+    "precioCMR": 2399990,
+    "precioNormal": 2479990,
+    "precioOferta": 2399990,
+    "sku": "17776883",
+    "skus": [
+     "17776885",
+     "17776883",
+     "17776886",
+     "17776884"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776883"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Borgoña/Plata/Glaciar/Negro",
+    "colores": [
+     "Borgoña",
+     "Plata",
+     "Glaciar",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776876_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro Max",
+    "planes": [],
+    "precioCMR": 1619990,
+    "precioNormal": 1699990,
+    "precioOferta": 1619990,
+    "sku": "17776876",
+    "skus": [
+     "17776877",
+     "17776876",
+     "17776878",
+     "17776875"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776876"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Borgoña/Plata/Glaciar/Negro",
+    "colores": [
+     "Borgoña",
+     "Plata",
+     "Glaciar",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776879_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro Max",
+    "planes": [],
+    "precioCMR": 1859990,
+    "precioNormal": 1959990,
+    "precioOferta": 1859990,
+    "sku": "17776879",
+    "skus": [
+     "17776881",
+     "17776880",
+     "17776882",
+     "17776879"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776879"
+   },
+   {
+    "capacidad": "1TB",
+    "color": "Negro Especial/Azul Cielo/Blanco Nube",
+    "colores": [
+     "Negro Especial",
+     "Azul Cielo",
+     "Blanco Nube"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564095_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone Air",
+    "planes": [],
+    "precioCMR": 1638990,
+    "precioNormal": 1819990,
+    "precioOferta": 1638990,
+    "sku": "17564095",
+    "skus": [
+     "17564095",
+     "17564098",
+     "17564096"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564095"
+   },
+   {
+    "capacidad": "1TB",
+    "color": "Oro Claro",
+    "colores": [
+     "Oro Claro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564097_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone Air",
+    "planes": [],
+    "precioCMR": 1819990,
+    "precioNormal": 1819990,
+    "precioOferta": 1819990,
+    "sku": "17564097",
+    "skus": [
+     "17564097"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564097"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Negro Espacial/Blanco Nube/Oro Claro/Azul Cielo",
+    "colores": [
+     "Negro Espacial",
+     "Blanco Nube",
+     "Oro Claro",
+     "Azul Cielo"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564087_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone Air",
+    "planes": [],
+    "precioCMR": 1299990,
+    "precioNormal": 1299990,
+    "precioOferta": 1299990,
+    "sku": "17564087",
+    "skus": [
+     "17564087",
+     "17564088",
+     "17564089",
+     "17564090"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564087"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Negro Especial/Azul Cielo/Blanco Nube/Oro Claro",
+    "colores": [
+     "Negro Especial",
+     "Azul Cielo",
+     "Blanco Nube",
+     "Oro Claro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564091_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone Air",
+    "planes": [],
+    "precioCMR": 1406990,
+    "precioNormal": 1559990,
+    "precioOferta": 1406990,
+    "sku": "17564091",
+    "skus": [
+     "17564091",
+     "17564094",
+     "17564092",
+     "17564093"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564091"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Blanco estrella/Cielo Nocturno",
+    "colores": [
+     "Blanco estrella",
+     "Cielo Nocturno"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776887_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone Duo",
+    "planes": [],
+    "precioCMR": 2499990,
+    "precioNormal": 2499990,
+    "precioOferta": 2499990,
+    "sku": "17776887",
+    "skus": [
+     "17776887",
+     "17776888"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776887"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Blanco estrella",
+    "colores": [
+     "Blanco estrella"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776889_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone Duo",
+    "planes": [],
+    "precioCMR": 2759990,
+    "precioNormal": 2759990,
+    "precioOferta": 2759990,
+    "sku": "17776889",
+    "skus": [
+     "17776889"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776889"
+   }
+  ],
+  "leido": "31 dic, 10:35 (iPhone, planes, iPad, Mac y AirPods) · Apple Watch al 7 dic"
+ },
+ "iphone__planes": {
+  "items": [
+   {
+    "capacidad": "1TB",
+    "color": "Negro/Borgoña",
+    "colores": [
+     "Negro",
+     "Borgoña"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776883_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro Max",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 2139990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 2129990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 2179990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 2399990,
+    "precioNormal": 2479990,
+    "precioOferta": 2399990,
+    "sku": "17776883",
+    "skus": [
+     "17776883",
+     "17776885"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17776883"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Negro",
+    "colores": [
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776875_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro Max",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 1299990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 29990,
+      "compania": "Claro",
+      "cuotaInicial": 1259990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX LIBRE PRO"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 1309990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 29990,
+      "compania": "Entel",
+      "cuotaInicial": 1259990,
+      "gigas": "600",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 29.990"
+     },
+     {
+      "cargoFijo": 23990,
+      "compania": "Movistar",
+      "cuotaInicial": 1319990,
+      "gigas": "Libres",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Mandato 5G Libre Pro"
+     },
+     {
+      "cargoFijo": 27990,
+      "compania": "Movistar",
+      "cuotaInicial": 1259990,
+      "gigas": "Libres",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Mandato 5G Libre Ultra"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 1319990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 1619990,
+    "precioNormal": 1699990,
+    "precioOferta": 1619990,
+    "sku": "17776875",
+    "skus": [
+     "17776875"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17776875"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Negro",
+    "colores": [
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776879_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro Max",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 1529990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 1519990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 1569990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 1859990,
+    "precioNormal": 1959990,
+    "precioOferta": 1859990,
+    "sku": "17776879",
+    "skus": [
+     "17776879"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17776879"
+   },
+   {
+    "capacidad": "1TB",
+    "color": "Borgoña/Negro",
+    "colores": [
+     "Borgoña",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776871_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 1989990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 1979990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 2029990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 2249990,
+    "precioNormal": 2329990,
+    "precioOferta": 2249990,
+    "sku": "17776871",
+    "skus": [
+     "17776873",
+     "17776871"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17776871"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Borgoña/Glaciar/Negro/Plata",
+    "colores": [
+     "Borgoña",
+     "Glaciar",
+     "Negro",
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776863_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro",
+    "planes": [
+     {
+      "cargoFijo": 19990,
+      "compania": "Claro",
+      "cuotaInicial": 1229990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX L LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 1139990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 29990,
+      "compania": "Claro",
+      "cuotaInicial": 1129990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX LIBRE PRO"
+     },
+     {
+      "cargoFijo": 20990,
+      "compania": "Entel",
+      "cuotaInicial": 1239990,
+      "gigas": "200",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 20990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 1169990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 29990,
+      "compania": "Entel",
+      "cuotaInicial": 1119990,
+      "gigas": "600",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 29.990"
+     },
+     {
+      "cargoFijo": 27990,
+      "compania": "Movistar",
+      "cuotaInicial": 1179990,
+      "gigas": "Libres",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Mandato 5G Libre Ultra"
+     },
+     {
+      "cargoFijo": 19990,
+      "compania": "WOM",
+      "cuotaInicial": 1219990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 400 GIGAS"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 1179990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 1479990,
+    "precioNormal": 1549990,
+    "precioOferta": 1479990,
+    "sku": "17776863",
+    "skus": [
+     "17776865",
+     "17776866",
+     "17776863",
+     "17776864"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17776863"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Borgoña/Glaciar/Negro/Plata",
+    "colores": [
+     "Borgoña",
+     "Glaciar",
+     "Negro",
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776869_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 18 Pro",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 1399990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 1389990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 1439990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 1729990,
+    "precioNormal": 1809990,
+    "precioOferta": 1729990,
+    "sku": "17776869",
+    "skus": [
+     "17776869",
+     "17776870",
+     "17776867",
+     "17776868"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17776869"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Blanco/Negro/Azul Niebla",
+    "colores": [
+     "Blanco",
+     "Negro",
+     "Azul Niebla"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564056_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 709990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 749990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 23990,
+      "compania": "Movistar",
+      "cuotaInicial": 719990,
+      "gigas": "Libres",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Mandato 5G Libre Pro"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 749990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 1049990,
+    "precioNormal": 1099990,
+    "precioOferta": 1049990,
+    "sku": "17564056",
+    "skus": [
+     "17564057",
+     "17564056",
+     "17564058"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17564056"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Azul Niebla",
+    "colores": [
+     "Azul Niebla"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564063_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 989990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 1019990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 999990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 1259990,
+    "precioNormal": 1259990,
+    "precioOferta": 1259990,
+    "sku": "17564063",
+    "skus": [
+     "17564063"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17564063"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Naranjo Cósmico",
+    "colores": [
+     "Naranjo Cósmico"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564067_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 1109990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 1119990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 1139990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 1399990,
+    "precioNormal": 1429990,
+    "precioOferta": 1399990,
+    "sku": "17564067",
+    "skus": [
+     "17564067"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17564067"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Naranjo Cósmico/Azul",
+    "colores": [
+     "Naranjo Cósmico",
+     "Azul"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564070_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 1229990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 1239990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 1264990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 1519990,
+    "precioNormal": 1689990,
+    "precioOferta": 1519990,
+    "sku": "17564070",
+    "skus": [
+     "17564070",
+     "17564071"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17564070"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Azul/Naranjo Cósmico",
+    "colores": [
+     "Azul",
+     "Naranjo Cósmico"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564076_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro Max",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 1209990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 1219990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 1239990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 1499990,
+    "precioNormal": 1549990,
+    "precioOferta": 1499990,
+    "sku": "17564076",
+    "skus": [
+     "17564077",
+     "17564076"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17564076"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Azul/Naranjo Cósmico/Plata",
+    "colores": [
+     "Azul",
+     "Naranjo Cósmico",
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17564078_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17 Pro Max",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 1339990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 1349990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 1369990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 1629990,
+    "precioNormal": 1809990,
+    "precioOferta": 1629990,
+    "sku": "17564078",
+    "skus": [
+     "17564080",
+     "17564079",
+     "17564078"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17564078"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Negro/Rosado/Blanco",
+    "colores": [
+     "Negro",
+     "Rosado",
+     "Blanco"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17683635_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone 17e",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 529990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 529990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 549990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 819990,
+    "precioNormal": 849990,
+    "precioOferta": 819990,
+    "sku": "17683635",
+    "skus": [
+     "17683635",
+     "17683637",
+     "17683636"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17683635"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Cielo Nocturno/Blanco estrella",
+    "colores": [
+     "Cielo Nocturno",
+     "Blanco estrella"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776887_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone Duo",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 2189990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 2149990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 2199990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 2499990,
+    "precioNormal": 2499990,
+    "precioOferta": 2499990,
+    "sku": "17776887",
+    "skus": [
+     "17776888",
+     "17776887"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17776887"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Blanco estrella",
+    "colores": [
+     "Blanco estrella"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776889_1/public",
+    "marca": "Apple",
+    "modelo": "iPhone Duo",
+    "planes": [
+     {
+      "cargoFijo": 24990,
+      "compania": "Claro",
+      "cuotaInicial": 2449990,
+      "gigas": "400",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN CLARO MAX XL LIBRE"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "Entel",
+      "cuotaInicial": 2399990,
+      "gigas": "300",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "Plan Entel 24990"
+     },
+     {
+      "cargoFijo": 24990,
+      "compania": "WOM",
+      "cuotaInicial": 2459990,
+      "gigas": "500",
+      "mandato": 18,
+      "minutos": "Libres",
+      "plan": "PLAN RETAIL 500 GIGAS"
+     }
+    ],
+    "precioCMR": 2759990,
+    "precioNormal": 2759990,
+    "precioOferta": 2759990,
+    "sku": "17776889",
+    "skus": [
+     "17776889"
+    ],
+    "stock": null,
+    "tipo": "plan",
+    "url": "https://www.falabella.com/falabella-cl/plans/17776889"
+   }
+  ],
+  "leido": "31 dic, 10:35"
+ },
+ "ipad": {
+  "items": [
+   {
+    "capacidad": "128GB",
+    "color": "Purple/Stralight/Space Grey/Azul Claro",
+    "colores": [
+     "Purple",
+     "Stralight",
+     "Space Grey",
+     "Azul Claro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80724551_1/public",
+    "marca": "Apple",
+    "modelo": "iPad Air 11\" (Chip M4, Wi-Fi)",
+    "planes": [],
+    "precioCMR": 919990,
+    "precioNormal": 999990,
+    "precioOferta": 929990,
+    "sku": "80724551",
+    "skus": [
+     "80724551",
+     "80724550",
+     "80724549",
+     "80754725"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80724551"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Stralight",
+    "colores": [
+     "Stralight"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80754726_1/public",
+    "marca": "Apple",
+    "modelo": "iPad Air 11\" (Chip M4, Wi-Fi)",
+    "planes": [],
+    "precioCMR": 1049990,
+    "precioNormal": 1099990,
+    "precioOferta": 1059990,
+    "sku": "80754726",
+    "skus": [
+     "80754726"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80754726"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Space Grey",
+    "colores": [
+     "Space Grey"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80724552_1/public",
+    "marca": "Apple",
+    "modelo": "iPad Air 11\" (Chip M4, Wi-Fi)",
+    "planes": [],
+    "precioCMR": 1099990,
+    "precioNormal": 1099990,
+    "precioOferta": 1099990,
+    "sku": "80724552",
+    "skus": [
+     "80724552"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80724552"
+   },
+   {
+    "capacidad": "128GB",
+    "color": "Space Grey",
+    "colores": [
+     "Space Grey"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80724555_1/public",
+    "marca": "Apple",
+    "modelo": "iPad Air 13\" (Chip M4, Wi-Fi)",
+    "planes": [],
+    "precioCMR": 1179990,
+    "precioNormal": 1239990,
+    "precioOferta": 1239990,
+    "sku": "80724555",
+    "skus": [
+     "80724555"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80724555"
+   },
+   {
+    "capacidad": "128GB",
+    "color": "Azul Claro",
+    "colores": [
+     "Azul Claro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80767566_1/public",
+    "marca": "Apple",
+    "modelo": "iPad Air 13\" (Chip M4, Wi-Fi)",
+    "planes": [],
+    "precioCMR": 1199990,
+    "precioNormal": 1239990,
+    "precioOferta": 1199990,
+    "sku": "80767566",
+    "skus": [
+     "80767566"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80767566"
+   },
+   {
+    "capacidad": "256GB",
+    "color": "Space Grey/Purple/Azul Claro",
+    "colores": [
+     "Space Grey",
+     "Purple",
+     "Azul Claro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80724556_1/public",
+    "marca": "Apple",
+    "modelo": "iPad Air 13\" (Chip M4, Wi-Fi)",
+    "planes": [],
+    "precioCMR": 1299990,
+    "precioNormal": 1369990,
+    "precioOferta": 1319990,
+    "sku": "80724556",
+    "skus": [
+     "80724556",
+     "80724553",
+     "80767567"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80724556"
+   }
+  ],
+  "leido": "31 dic, 10:35"
+ },
+ "mac": {
+  "items": [
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/80836045_1/public",
+    "marca": "Apple",
+    "modelo": "Mac Mini/12C CPU/12C GPU/16GB",
+    "planes": [],
+    "precioCMR": 1189990,
+    "precioNormal": 1189990,
+    "precioOferta": 1189990,
+    "sku": "80836045",
+    "skus": [
+     "80836045"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80836045",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "",
+    "color": "Plata/Azul Cielo",
+    "colores": [
+     "Plata",
+     "Azul Cielo"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80742760_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 13.6\" (Chip M5 (10n CPU, 10n GPU), 16GB RAM, 1TB SSD)",
+    "planes": [],
+    "precioCMR": 1849990,
+    "precioNormal": 2119990,
+    "precioOferta": 2119990,
+    "sku": "80742760",
+    "skus": [
+     "80742760",
+     "80742759"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80742760",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "",
+    "color": "Medianoche",
+    "colores": [
+     "Medianoche"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80754723_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 13.6\" (Chip M5 (10n CPU, 10n GPU), 16GB RAM, 1TB SSD)",
+    "planes": [],
+    "precioCMR": 1849990,
+    "precioNormal": 2119990,
+    "precioOferta": 1969990,
+    "sku": "80754723",
+    "skus": [
+     "80754723"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80754723",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "",
+    "color": "Blanco Estelar",
+    "colores": [
+     "Blanco Estelar"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80744604_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 13.6\" (Chip M5 (10n CPU, 10n GPU), 16GB RAM, 1TB SSD)",
+    "planes": [],
+    "precioCMR": 1969990,
+    "precioNormal": 2119990,
+    "precioOferta": 1969990,
+    "sku": "80744604",
+    "skus": [
+     "80744604"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80744604",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "1TB",
+    "color": "Plata",
+    "colores": [
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80742761_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 13.6\" (Chip M5 (10n CPU, 10n GPU), 24GB RAM, 1TB SSD)",
+    "planes": [],
+    "precioCMR": 2149990,
+    "precioNormal": 2379990,
+    "precioOferta": 2199990,
+    "sku": "80742761",
+    "skus": [
+     "80742761"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80742761",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "1TB",
+    "color": "Medianoche",
+    "colores": [
+     "Medianoche"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80754724_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 13.6\" (Chip M5 (10n CPU, 10n GPU), 24GB RAM, 1TB SSD)",
+    "planes": [],
+    "precioCMR": 2199990,
+    "precioNormal": 2379990,
+    "precioOferta": 2219990,
+    "sku": "80754724",
+    "skus": [
+     "80754724"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80754724",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Blanco Estelar",
+    "colores": [
+     "Blanco Estelar"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80724672_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 13.6\" (Chip M5 (10n CPU, 8n GPU), 16GB RAM, 512GB SSD)",
+    "planes": [],
+    "precioCMR": 1499990,
+    "precioNormal": 1729990,
+    "precioOferta": 1729990,
+    "sku": "80724672",
+    "skus": [
+     "80724672"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80724672",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Azul Cielo",
+    "colores": [
+     "Azul Cielo"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80724682_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 13.6\" (Chip M5 (10n CPU, 8n GPU), 16GB RAM, 512GB SSD)",
+    "planes": [],
+    "precioCMR": 1499990,
+    "precioNormal": 1729990,
+    "precioOferta": 1599990,
+    "sku": "80724682",
+    "skus": [
+     "80724682"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80724682",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Medianoche/Plata",
+    "colores": [
+     "Medianoche",
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80724681_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 13.6\" (Chip M5 (10n CPU, 8n GPU), 16GB RAM, 512GB SSD)",
+    "planes": [],
+    "precioCMR": 1729990,
+    "precioNormal": 1729990,
+    "precioOferta": 1729990,
+    "sku": "80724681",
+    "skus": [
+     "80724681",
+     "80724688"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80724681",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "1TB",
+    "color": "Medianoche",
+    "colores": [
+     "Medianoche"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80724673_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 15.3\" (Chip M5 (10n CPU, 10n GPU), 16GB RAM)",
+    "planes": [],
+    "precioCMR": 2249990,
+    "precioNormal": 2449990,
+    "precioOferta": 2249990,
+    "sku": "80724673",
+    "skus": [
+     "80724673"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80724673",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "1TB",
+    "color": "Plata",
+    "colores": [
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80744606_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 15.3\" (Chip M5 (10n CPU, 10n GPU), 16GB RAM)",
+    "planes": [],
+    "precioCMR": 2449990,
+    "precioNormal": 2449990,
+    "precioOferta": 2449990,
+    "sku": "80744606",
+    "skus": [
+     "80744606"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80744606",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Plata/Blanco Estelar",
+    "colores": [
+     "Plata",
+     "Blanco Estelar"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80742758_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 15.3\" (Chip M5 (10n CPU, 10n GPU), 16GB RAM)",
+    "planes": [],
+    "precioCMR": 1749990,
+    "precioNormal": 2059990,
+    "precioOferta": 2059990,
+    "sku": "80742758",
+    "skus": [
+     "80744605",
+     "80742758"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80742758",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "512GB",
+    "color": "Medianoche/Azul Cielo",
+    "colores": [
+     "Medianoche",
+     "Azul Cielo"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80724680_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Air 15.3\" (Chip M5 (10n CPU, 10n GPU), 16GB RAM)",
+    "planes": [],
+    "precioCMR": 1879990,
+    "precioNormal": 2059990,
+    "precioOferta": 1899990,
+    "sku": "80724680",
+    "skus": [
+     "80724680",
+     "80744602"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80724680",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "",
+    "color": "Plata/Negro Espacial",
+    "colores": [
+     "Plata",
+     "Negro Espacial"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80879943_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Pro 14 XDR (Chip M5 Pro 24GB RAM) 1TB SSD",
+    "planes": [],
+    "precioCMR": 3499990,
+    "precioNormal": 3789990,
+    "precioOferta": 3549990,
+    "sku": "80879943",
+    "skus": [
+     "80879942",
+     "80879943"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80879943",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/80879946_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Pro 14\" (Chip M6 16GB RAM 1TB SSD)",
+    "planes": [],
+    "precioCMR": 2499990,
+    "precioNormal": 2709990,
+    "precioOferta": 2519990,
+    "sku": "80879946",
+    "skus": [
+     "80879946"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80879946",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "",
+    "color": "Negro Espacial/Plata",
+    "colores": [
+     "Negro Espacial",
+     "Plata"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80879953_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Pro 14\" (Chip M6 24GB RAM 1TB SSD)",
+    "planes": [],
+    "precioCMR": 2779990,
+    "precioNormal": 2969990,
+    "precioOferta": 2799990,
+    "sku": "80879953",
+    "skus": [
+     "80879953",
+     "80879956"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80879953",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/80879941_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Pro 14\" (Chip M6 32GB RAM 1TB SSD)",
+    "planes": [],
+    "precioCMR": 2979990,
+    "precioNormal": 3229990,
+    "precioOferta": 2999990,
+    "sku": "80879941",
+    "skus": [
+     "80879941",
+     "80879954"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80879941",
+    "nota": "Precio exclusivo internet"
+   },
+   {
+    "capacidad": "",
+    "color": "Plata/Negro",
+    "colores": [
+     "Plata",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/80879957_1/public",
+    "marca": "Apple",
+    "modelo": "MacBook Pro 16 XDR (Chip M5 Pro 24GB RAM) 1TB",
+    "planes": [],
+    "precioCMR": 4149990,
+    "precioNormal": 4499990,
+    "precioOferta": 4199990,
+    "sku": "80879957",
+    "skus": [
+     "80879960",
+     "80879957"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/80879957",
+    "nota": "Precio exclusivo internet"
+   }
+  ],
+  "leido": "31 dic, 10:35"
+ },
+ "watch": {
+  "items": [
+   {
+    "capacidad": "42MM",
+    "color": "Plata M/L/Oro Rosado M/L/Plata S/M/Negro Azabache M/L/Gris Espacial S/M/Gris Espacial M/L/Oro Rosado S/M",
+    "colores": [
+     "Plata M/L",
+     "Oro Rosado M/L",
+     "Plata S/M",
+     "Negro Azabache M/L",
+     "Gris Espacial S/M",
+     "Gris Espacial M/L",
+     "Oro Rosado S/M"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17809976_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 11 (GPS + Cellular, Aluminio)",
+    "planes": [],
+    "precioCMR": 449990,
+    "precioNormal": 599990,
+    "precioOferta": 469990,
+    "sku": "17809976",
+    "skus": [
+     "17809977",
+     "17809975",
+     "17809976",
+     "17809971",
+     "17809972",
+     "17809973",
+     "17809974"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17809976"
+   },
+   {
+    "capacidad": "L",
+    "color": "Blue Ocean/Black Ocean",
+    "colores": [
+     "Blue Ocean",
+     "Black Ocean"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584380_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 3 (49mm, GPS + Cellular, Titanio)",
+    "planes": [],
+    "precioCMR": 799990,
+    "precioNormal": 1099990,
+    "precioOferta": 799990,
+    "sku": "17584380",
+    "skus": [
+     "17584380",
+     "17584377"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584380"
+   },
+   {
+    "capacidad": "44MM",
+    "color": "Blanco Estelar S/M/Medianoche S/M/Blanco Estelar M/L/Medianoche M/L",
+    "colores": [
+     "Blanco Estelar S/M",
+     "Medianoche S/M",
+     "Blanco Estelar M/L",
+     "Medianoche M/L"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17809965_1/public",
+    "marca": "Apple",
+    "modelo": "Watch SE 3 GPS + Cellular 44mm",
+    "planes": [],
+    "precioCMR": 319990,
+    "precioNormal": 399990,
+    "precioOferta": 319990,
+    "sku": "17809965",
+    "skus": [
+     "17809963",
+     "17809965",
+     "17809964",
+     "17809966"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17809965"
+   },
+   {
+    "capacidad": "40MM",
+    "color": "Medianoche M/L/Blanco Estelar S/M/Blanco Estelar M/L/Medianoche S/M",
+    "colores": [
+     "Medianoche M/L",
+     "Blanco Estelar S/M",
+     "Blanco Estelar M/L",
+     "Medianoche S/M"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17809959_1/public",
+    "marca": "Apple",
+    "modelo": "Watch SE 3 (GPS + Cellular, Aluminio)",
+    "planes": [],
+    "precioCMR": 289990,
+    "precioNormal": 369990,
+    "precioOferta": 299990,
+    "sku": "17809959",
+    "skus": [
+     "17809962",
+     "17809959",
+     "17809960",
+     "17809961"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17809959"
+   },
+   {
+    "capacidad": "46MM",
+    "color": "Titanio Pizarra Milanesa S/M/Titanio Pizarra Milanesa M/L/Titanio Color Oro Milanesa S/M/Titanio Color Oro Milanesa M/L",
+    "colores": [
+     "Titanio Pizarra Milanesa S/M",
+     "Titanio Pizarra Milanesa M/L",
+     "Titanio Color Oro Milanesa S/M",
+     "Titanio Color Oro Milanesa M/L"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17809995_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 11 (GPS + Cellular, Aluminio)",
+    "planes": [],
+    "precioCMR": 549990,
+    "precioNormal": 899990,
+    "precioOferta": 579990,
+    "sku": "17809995",
+    "skus": [
+     "17809994",
+     "17809995",
+     "17809996",
+     "17809997"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17809995"
+   },
+   {
+    "capacidad": "46MM",
+    "color": "Titanio Color Oro S/M/Titanio Pizarra M/L/Titanio Pizarra S/M",
+    "colores": [
+     "Titanio Color Oro S/M",
+     "Titanio Pizarra M/L",
+     "Titanio Pizarra S/M"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17809991_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 11 (GPS + Cellular, Aluminio)",
+    "planes": [],
+    "precioCMR": 519990,
+    "precioNormal": 849990,
+    "precioOferta": 549990,
+    "sku": "17809991",
+    "skus": [
+     "17809993",
+     "17809992",
+     "17809991"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17809991"
+   },
+   {
+    "capacidad": "46MM",
+    "color": "Negro Azabache S/M/Plata M/L/Gris Espacial S/M/Oro Rosado S/M/Gris Espacial M/L/Oro Rosado M/L/Negro Azabache M/L/Plata S/M",
+    "colores": [
+     "Negro Azabache S/M",
+     "Plata M/L",
+     "Gris Espacial S/M",
+     "Oro Rosado S/M",
+     "Gris Espacial M/L",
+     "Oro Rosado M/L",
+     "Negro Azabache M/L",
+     "Plata S/M"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17809986_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 11 (GPS + Cellular, Aluminio)",
+    "planes": [],
+    "precioCMR": 469990,
+    "precioNormal": 629990,
+    "precioOferta": 499990,
+    "sku": "17809986",
+    "skus": [
+     "17809983",
+     "17809990",
+     "17809985",
+     "17809987",
+     "17809986",
+     "17809988",
+     "17809984",
+     "17809989"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17809986"
+   },
+   {
+    "capacidad": "",
+    "color": "Milanese",
+    "colores": [
+     "Milanese"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17809967_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 3 GPS + Cellular 49mm Titanio Natural Estilo Milanés S",
+    "planes": [],
+    "precioCMR": 799990,
+    "precioNormal": 1199990,
+    "precioOferta": 799990,
+    "sku": "17809967",
+    "skus": [
+     "17809967"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17809967"
+   },
+   {
+    "capacidad": "M/L",
+    "color": "Azul/Oliva/Negro",
+    "colores": [
+     "Azul",
+     "Oliva",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776939_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 12 GPS • Caja de aluminio de 42 mm • Correa deportiva",
+    "planes": [],
+    "precioCMR": 479990,
+    "precioNormal": 519990,
+    "precioOferta": 479990,
+    "sku": "17776939",
+    "skus": [
+     "17776939",
+     "17776945",
+     "17776941"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776939"
+   },
+   {
+    "capacidad": "S/M",
+    "color": "Azul/Gold/Oliva/Negro",
+    "colores": [
+     "Azul",
+     "Gold",
+     "Oliva",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776938_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 12 GPS • Caja de aluminio de 42 mm • Correa deportiva",
+    "planes": [],
+    "precioCMR": 479990,
+    "precioNormal": 519990,
+    "precioOferta": 479990,
+    "sku": "17776938",
+    "skus": [
+     "17776938",
+     "17776942",
+     "17776944",
+     "17776940"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776938"
+   },
+   {
+    "capacidad": "M/L",
+    "color": "Gold",
+    "colores": [
+     "Gold"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776943_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 12 GPS • Caja de aluminio de 42 mm",
+    "planes": [],
+    "precioCMR": 519990,
+    "precioNormal": 519990,
+    "precioOferta": 519990,
+    "sku": "17776943",
+    "skus": [
+     "17776943"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776943"
+   },
+   {
+    "capacidad": "M/L",
+    "color": "Negro/Azul/Gold/Oliva",
+    "colores": [
+     "Negro",
+     "Azul",
+     "Gold",
+     "Oliva"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776949_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 12 GPS • Caja de aluminio de 46 mm • Correa deportiva",
+    "planes": [],
+    "precioCMR": 539990,
+    "precioNormal": 589990,
+    "precioOferta": 539990,
+    "sku": "17776949",
+    "skus": [
+     "17776949",
+     "17776947",
+     "17776951",
+     "17776953"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776949"
+   },
+   {
+    "capacidad": "S/M",
+    "color": "Gold",
+    "colores": [
+     "Gold"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776950_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 12 GPS • Caja de aluminio de 46 mm",
+    "planes": [],
+    "precioCMR": 589990,
+    "precioNormal": 589990,
+    "precioOferta": 589990,
+    "sku": "17776950",
+    "skus": [
+     "17776950"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776950"
+   },
+   {
+    "capacidad": "M/L",
+    "color": "Negro/Purple/Rose Gold/Space Grey",
+    "colores": [
+     "Negro",
+     "Purple",
+     "Rose Gold",
+     "Space Grey"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584373_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 11 46mm(GPS, Aluminio)",
+    "planes": [],
+    "precioCMR": 449990,
+    "precioNormal": 599990,
+    "precioOferta": 469990,
+    "sku": "17584373",
+    "skus": [
+     "17584373",
+     "17584376",
+     "17584375",
+     "17584374"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584373"
+   },
+   {
+    "capacidad": "S/M",
+    "color": "Negro/Purple/Gris/Rose Gold",
+    "colores": [
+     "Negro",
+     "Purple",
+     "Gris",
+     "Rose Gold"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584369_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 11 46mm(GPS, Aluminio)",
+    "planes": [],
+    "precioCMR": 449990,
+    "precioNormal": 599990,
+    "precioOferta": 469990,
+    "sku": "17584369",
+    "skus": [
+     "17584369",
+     "17584372",
+     "17584370",
+     "17584371"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584369"
+   },
+   {
+    "capacidad": "S/M",
+    "color": "Rose Gold/Gris/Purple/Negro",
+    "colores": [
+     "Rose Gold",
+     "Gris",
+     "Purple",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584362_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 11 42mm(GPS, Aluminio)",
+    "planes": [],
+    "precioCMR": 449990,
+    "precioNormal": 569990,
+    "precioOferta": 469990,
+    "sku": "17584362",
+    "skus": [
+     "17584363",
+     "17584362",
+     "17584364",
+     "17584361"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584362"
+   },
+   {
+    "capacidad": "M/L",
+    "color": "Gris/Purple/Negro/Rose Gold",
+    "colores": [
+     "Gris",
+     "Purple",
+     "Negro",
+     "Rose Gold"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584365_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 11 42mm(GPS, Aluminio)",
+    "planes": [],
+    "precioCMR": 449990,
+    "precioNormal": 569990,
+    "precioOferta": 469990,
+    "sku": "17584365",
+    "skus": [
+     "17584366",
+     "17584368",
+     "17584365",
+     "17584367"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584365"
+   },
+   {
+    "capacidad": "M",
+    "color": "Borgoña Alpin",
+    "colores": [
+     "Borgoña Alpin"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776965_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 + Cellular • Caja de titanio de 49 mm • Correa Alpine",
+    "planes": [],
+    "precioCMR": 949990,
+    "precioNormal": 989990,
+    "precioOferta": 949990,
+    "sku": "17776965",
+    "skus": [
+     "17776965"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776965"
+   },
+   {
+    "capacidad": "L",
+    "color": "Borgoña Alpin",
+    "colores": [
+     "Borgoña Alpin"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776966_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 + Cellular • Caja de titanio de 49 mm • Correa Alpine",
+    "planes": [],
+    "precioCMR": 949990,
+    "precioNormal": 989990,
+    "precioOferta": 949990,
+    "sku": "17776966",
+    "skus": [
+     "17776966"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776966"
+   },
+   {
+    "capacidad": "M/L",
+    "color": "Borgoña",
+    "colores": [
+     "Borgoña"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776968_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 + Cellular • Caja de titanio de 49 mm • Correa Alpine",
+    "planes": [],
+    "precioCMR": 949990,
+    "precioNormal": 989990,
+    "precioOferta": 949990,
+    "sku": "17776968",
+    "skus": [
+     "17776968"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776968"
+   },
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/17776964_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 GPS + Cellular • Caja de titanio negro de 49 mm • Correa Ocean negro translúcido",
+    "planes": [],
+    "precioCMR": 949990,
+    "precioNormal": 989990,
+    "precioOferta": 949990,
+    "sku": "17776964",
+    "skus": [
+     "17776964"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776964"
+   },
+   {
+    "capacidad": "S/M",
+    "color": "Arena",
+    "colores": [
+     "Arena"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776960_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 GPS + Cellular • Caja de titanio de 49 mm • Correa Alpine",
+    "planes": [],
+    "precioCMR": 949990,
+    "precioNormal": 989990,
+    "precioOferta": 949990,
+    "sku": "17776960",
+    "skus": [
+     "17776960"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776960"
+   },
+   {
+    "capacidad": "L",
+    "color": "Desierto",
+    "colores": [
+     "Desierto"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776959_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 GPS + Cellular • Caja de titanio de 49 mm • Correa Alpine",
+    "planes": [],
+    "precioCMR": 949990,
+    "precioNormal": 989990,
+    "precioOferta": 949990,
+    "sku": "17776959",
+    "skus": [
+     "17776959"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776959"
+   },
+   {
+    "capacidad": "S/M",
+    "color": "Negro/Blanco",
+    "colores": [
+     "Negro",
+     "Blanco"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584358_1/public",
+    "marca": "Apple",
+    "modelo": "Watch SE 3 44mm (GPS, Aluminio)",
+    "planes": [],
+    "precioCMR": 319990,
+    "precioNormal": 379990,
+    "precioOferta": 319990,
+    "sku": "17584358",
+    "skus": [
+     "17584358",
+     "17584357"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584358"
+   },
+   {
+    "capacidad": "M/L",
+    "color": "Blanco/Negro",
+    "colores": [
+     "Blanco",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584359_1/public",
+    "marca": "Apple",
+    "modelo": "Watch SE 3 44mm (GPS, Aluminio)",
+    "planes": [],
+    "precioCMR": 319990,
+    "precioNormal": 379990,
+    "precioOferta": 319990,
+    "sku": "17584359",
+    "skus": [
+     "17584359",
+     "17584360"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584359"
+   },
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/17776957_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 GPS + Cellular • Caja de titanio natural de 49 mm • Correa Ocean gris translúcido",
+    "planes": [],
+    "precioCMR": 949990,
+    "precioNormal": 989990,
+    "precioOferta": 949990,
+    "sku": "17776957",
+    "skus": [
+     "17776957"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776957"
+   },
+   {
+    "capacidad": "M",
+    "color": "Milanés/Negro",
+    "colores": [
+     "Milanés",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776955_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 GPS + Cellular • Caja de titanio de 49 mm • Correa estilo milanés de titanio",
+    "planes": [],
+    "precioCMR": 1049990,
+    "precioNormal": 1109990,
+    "precioOferta": 1049990,
+    "sku": "17776955",
+    "skus": [
+     "17776955",
+     "17776962"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776955"
+   },
+   {
+    "capacidad": "L",
+    "color": "Milanés/Negro",
+    "colores": [
+     "Milanés",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776956_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 GPS + Cellular • Caja de titanio de 49 mm • Correa estilo milanés de titanio",
+    "planes": [],
+    "precioCMR": 1049990,
+    "precioNormal": 1109990,
+    "precioOferta": 1049990,
+    "sku": "17776956",
+    "skus": [
+     "17776956",
+     "17776963"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776956"
+   },
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/17572939_1/public",
+    "marca": "Apple",
+    "modelo": "Watch SE (2a Gen) caja 44mm de Aluminio color Medianoche , Correa Deportiva color Medianoche S/M",
+    "planes": [],
+    "precioCMR": 299990,
+    "precioNormal": 389990,
+    "precioOferta": 299990,
+    "sku": "17572939",
+    "skus": [
+     "17572939"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17572939"
+   },
+   {
+    "capacidad": "",
+    "color": "Plateado",
+    "colores": [
+     "Plateado"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/16920620_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 9 (Gps) - Aluminio 41 Mm - Correa Loop Deportiva",
+    "planes": [],
+    "precioCMR": 442990,
+    "precioNormal": 549990,
+    "precioOferta": 442990,
+    "sku": "16920620",
+    "skus": [
+     "16920620"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/16920620"
+   },
+   {
+    "capacidad": "",
+    "color": "Canela",
+    "colores": [
+     "Canela"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17268252_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 2 (Gps + Cellular) - Titanio 49 Mm - Correa Loop - Talla M",
+    "planes": [],
+    "precioCMR": 849990,
+    "precioNormal": 1049990,
+    "precioOferta": 849990,
+    "sku": "17268252",
+    "skus": [
+     "17268252"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17268252"
+   },
+   {
+    "capacidad": "L",
+    "color": "Negro/Azul",
+    "colores": [
+     "Negro",
+     "Azul"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584388_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 3 (Gps+Cellular)-Titanio 49mm - Correa Loop Trail - Talla L",
+    "planes": [],
+    "precioCMR": 799990,
+    "precioNormal": 1099990,
+    "precioOferta": 799990,
+    "sku": "17584388",
+    "skus": [
+     "17584388",
+     "17584390"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584388"
+   },
+   {
+    "capacidad": "M",
+    "color": "Azul/Negro",
+    "colores": [
+     "Azul",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584389_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 3 (Gps+Cellular)-Titanio 49mm - Correa Loop Trail - Talla M",
+    "planes": [],
+    "precioCMR": 799990,
+    "precioNormal": 1099990,
+    "precioOferta": 799990,
+    "sku": "17584389",
+    "skus": [
+     "17584389",
+     "17584387"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584389"
+   },
+   {
+    "capacidad": "M",
+    "color": "Milanese",
+    "colores": [
+     "Milanese"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584385_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 3 (49mm, GPS + Cellular, Titanio)",
+    "planes": [],
+    "precioCMR": 849990,
+    "precioNormal": 1199990,
+    "precioOferta": 849990,
+    "sku": "17584385",
+    "skus": [
+     "17584385"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584385"
+   },
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/17572908_1/public",
+    "marca": "Apple",
+    "modelo": "Watch S10 42mm Silver S/M Cellular",
+    "planes": [],
+    "precioCMR": 519990,
+    "precioNormal": 649990,
+    "precioOferta": 519990,
+    "sku": "17572908",
+    "skus": [
+     "17572908"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17572908"
+   },
+   {
+    "capacidad": "L",
+    "color": "Negro",
+    "colores": [
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584384_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 3 (49mm, GPS + Cellular, Titanio)",
+    "planes": [],
+    "precioCMR": 849990,
+    "precioNormal": 1199990,
+    "precioOferta": 849990,
+    "sku": "17584384",
+    "skus": [
+     "17584384"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584384"
+   },
+   {
+    "capacidad": "L",
+    "color": "Tit Milanese",
+    "colores": [
+     "Tit Milanese"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584386_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 3 (Gps+Cellular)-Titanio 49mm - Correa Loop Mil - Talla L",
+    "planes": [],
+    "precioCMR": 849990,
+    "precioNormal": 1199990,
+    "precioOferta": 849990,
+    "sku": "17584386",
+    "skus": [
+     "17584386"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584386"
+   },
+   {
+    "capacidad": "L",
+    "color": "Azul/Negro",
+    "colores": [
+     "Azul",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584382_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 3 (Gps+Cellular)-Titanio 49mm Talla L",
+    "planes": [],
+    "precioCMR": 799990,
+    "precioNormal": 1099990,
+    "precioOferta": 799990,
+    "sku": "17584382",
+    "skus": [
+     "17584382",
+     "17584378"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584382"
+   },
+   {
+    "capacidad": "M",
+    "color": "Azul",
+    "colores": [
+     "Azul"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584381_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 3 (49mm, GPS + Cellular, Titanio)",
+    "planes": [],
+    "precioCMR": 799990,
+    "precioNormal": 1099990,
+    "precioOferta": 799990,
+    "sku": "17584381",
+    "skus": [
+     "17584381"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584381"
+   },
+   {
+    "capacidad": "S/M",
+    "color": "Milanese",
+    "colores": [
+     "Milanese"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776954_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 12 GPS • Caja de aluminio de 42 mm • Correa deportiva",
+    "planes": [],
+    "precioCMR": 539990,
+    "precioNormal": 589990,
+    "precioOferta": 539990,
+    "sku": "17776954",
+    "skus": [
+     "17776954"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776954"
+   },
+   {
+    "capacidad": "S/M",
+    "color": "Negro/Oliva",
+    "colores": [
+     "Negro",
+     "Oliva"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776948_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 12 GPS • Caja de aluminio de 46 mm • Correa deportiva",
+    "planes": [],
+    "precioCMR": 539990,
+    "precioNormal": 589990,
+    "precioOferta": 539990,
+    "sku": "17776948",
+    "skus": [
+     "17776948",
+     "17776952"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776948"
+   },
+   {
+    "capacidad": "M",
+    "color": "Desierto",
+    "colores": [
+     "Desierto"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776958_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 GPS + Cellular • Caja de titanio de 49 mm • Correa Alpine",
+    "planes": [],
+    "precioCMR": 989990,
+    "precioNormal": 989990,
+    "precioOferta": 989990,
+    "sku": "17776958",
+    "skus": [
+     "17776958"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776958"
+   },
+   {
+    "capacidad": "M/L",
+    "color": "Arena",
+    "colores": [
+     "Arena"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776961_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 GPS + Cellular • Caja de titanio de 49 mm • Correa Alpine",
+    "planes": [],
+    "precioCMR": 989990,
+    "precioNormal": 989990,
+    "precioOferta": 989990,
+    "sku": "17776961",
+    "skus": [
+     "17776961"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776961"
+   },
+   {
+    "capacidad": "S/M",
+    "color": "Borgoña",
+    "colores": [
+     "Borgoña"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776967_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 4 + Cellular • Caja de titanio de 49 mm • Correa Alpine",
+    "planes": [],
+    "precioCMR": 989990,
+    "precioNormal": 989990,
+    "precioOferta": 989990,
+    "sku": "17776967",
+    "skus": [
+     "17776967"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776967"
+   },
+   {
+    "capacidad": "",
+    "color": "Rosado/Negro/Blanco",
+    "colores": [
+     "Rosado",
+     "Negro",
+     "Blanco"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/16920622_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Series 9 (Gps) - Aluminio 41 Mm - Correa Loop Deportiva",
+    "planes": [],
+    "precioCMR": 549990,
+    "precioNormal": 549990,
+    "precioOferta": 549990,
+    "sku": "16920622",
+    "skus": [
+     "16920622",
+     "16920618",
+     "16920616"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/16920622"
+   },
+   {
+    "capacidad": "",
+    "color": "Azul/Verde/Negro",
+    "colores": [
+     "Azul",
+     "Verde",
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/16920635_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 2 (Gps + Cellular) - Titanio 49 Mm - Correa Loop - Talla M",
+    "planes": [],
+    "precioCMR": 1049990,
+    "precioNormal": 1049990,
+    "precioOferta": 1049990,
+    "sku": "16920635",
+    "skus": [
+     "16920635",
+     "16920636",
+     "17268247"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/16920635"
+   },
+   {
+    "capacidad": "M",
+    "color": "Negro",
+    "colores": [
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584379_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 3 (Gps+Cellular)-Titanio 49mm Talla M",
+    "planes": [],
+    "precioCMR": 799990,
+    "precioNormal": 1099990,
+    "precioOferta": 799990,
+    "sku": "17584379",
+    "skus": [
+     "17584379"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584379"
+   },
+   {
+    "capacidad": "M/L",
+    "color": "Negro",
+    "colores": [
+     "Negro"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17584383_1/public",
+    "marca": "Apple",
+    "modelo": "Watch Ultra 3 (Gps+Cellular)-Titanio 49mm - Correa Loop Mil - Talla M",
+    "planes": [],
+    "precioCMR": 849990,
+    "precioNormal": 1199990,
+    "precioOferta": 849990,
+    "sku": "17584383",
+    "skus": [
+     "17584383"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17584383"
+   },
+   {
+    "capacidad": "S/M",
+    "color": "Blanco Estelar/Azul",
+    "colores": [
+     "Blanco Estelar",
+     "Azul"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776930_1/public",
+    "marca": "Apple",
+    "modelo": "Watch SE 3 40mm",
+    "planes": [],
+    "precioCMR": 289990,
+    "precioNormal": 319990,
+    "precioOferta": 299990,
+    "sku": "17776930",
+    "skus": [
+     "17776930",
+     "17776932"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776930"
+   },
+   {
+    "capacidad": "M/L",
+    "color": "Blanco Estelar/Azul",
+    "colores": [
+     "Blanco Estelar",
+     "Azul"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776931_1/public",
+    "marca": "Apple",
+    "modelo": "Watch SE 3 40mm",
+    "planes": [],
+    "precioCMR": 289990,
+    "precioNormal": 319990,
+    "precioOferta": 299990,
+    "sku": "17776931",
+    "skus": [
+     "17776931",
+     "17776933"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776931"
+   },
+   {
+    "capacidad": "S/M",
+    "color": "Blanco Estelar/Azul",
+    "colores": [
+     "Blanco Estelar",
+     "Azul"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776936_1/public",
+    "marca": "Apple",
+    "modelo": "Watch SE 3 44mm",
+    "planes": [],
+    "precioCMR": 319990,
+    "precioNormal": 349990,
+    "precioOferta": 319990,
+    "sku": "17776936",
+    "skus": [
+     "17776934",
+     "17776936"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776936"
+   },
+   {
+    "capacidad": "M/L",
+    "color": "Blanco Estelar/Azul",
+    "colores": [
+     "Blanco Estelar",
+     "Azul"
+    ],
+    "img": "https://media.falabella.com/falabellaCL/17776935_1/public",
+    "marca": "Apple",
+    "modelo": "Watch SE 3 44mm",
+    "planes": [],
+    "precioCMR": 319990,
+    "precioNormal": 349990,
+    "precioOferta": 319990,
+    "sku": "17776935",
+    "skus": [
+     "17776935",
+     "17776937"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776935"
+   }
+  ],
+  "leido": "7 dic, 10:30"
+ },
+ "airpods": {
+  "items": [
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/17776917_1/public",
+    "marca": "Apple",
+    "modelo": "AirPods 5",
+    "planes": [],
+    "precioCMR": 159500,
+    "precioNormal": 159500,
+    "precioOferta": 159500,
+    "sku": "17776917",
+    "skus": [
+     "17776917"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776917"
+   },
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/17776916_1/public",
+    "marca": "Apple",
+    "modelo": "AirPods 5 con Estuche de Carga Inalámbrica",
+    "planes": [],
+    "precioCMR": 169500,
+    "precioNormal": 179500,
+    "precioOferta": 169500,
+    "sku": "17776916",
+    "skus": [
+     "17776916"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17776916"
+   },
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/17564271_1/public",
+    "marca": "Apple",
+    "modelo": "AirPods Pro 3",
+    "planes": [],
+    "precioCMR": 289990,
+    "precioNormal": 329990,
+    "precioOferta": 289990,
+    "sku": "17564271",
+    "skus": [
+     "17564271"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/17564271"
+   },
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/5341682_1/public",
+    "marca": "Apple",
+    "modelo": "Audífonos EarPods Conector Lightning",
+    "planes": [],
+    "precioCMR": 18990,
+    "precioNormal": 24990,
+    "precioOferta": 19990,
+    "sku": "5341682",
+    "skus": [
+     "5341682"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/5341682"
+   },
+   {
+    "capacidad": "",
+    "color": "",
+    "colores": [],
+    "img": "https://media.falabella.com/falabellaCL/16996583_1/public",
+    "marca": "Apple",
+    "modelo": "Audífonos EarPods Conector Tipo C",
+    "planes": [],
+    "precioCMR": 18990,
+    "precioNormal": 24990,
+    "precioOferta": 19990,
+    "sku": "16996583",
+    "skus": [
+     "16996583"
+    ],
+    "stock": null,
+    "tipo": "producto",
+    "url": "https://www.falabella.com/falabella-cl/product/16996583"
+   }
+  ],
+  "leido": "31 dic, 10:35"
+ }
+}
